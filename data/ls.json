@@ -3,9 +3,9 @@
  "label": "LS증권",
  "slug": "ls",
  "mode": "실전투자",
- "updated_at": "2026-11-28 07:15:19",
- "updated_at_iso": "2026-11-28T07:15:19.124713+09:00",
- "now_ny": "2026-11-27 17:15:17 EST",
+ "updated_at": "2026-11-29 07:15:21",
+ "updated_at_iso": "2026-11-29T07:15:21.482477+09:00",
+ "now_ny": "2026-11-28 17:15:20 EST",
  "schedule": {
   "last_run_date": "2026-11-27",
   "last_reconcile_date": "2026-11-28",
@@ -500,7 +500,7 @@
  "bot_username": "hahamusuko_muhan_bot",
  "tax": {
   "year": 2026,
-  "updated_at": "2026-11-28 07:15",
+  "updated_at": "2026-11-29 07:15",
   "accounts": [
    {
     "label": "LS증권",
@@ -508,18 +508,18 @@
     "n_sells": 0,
     "source": "매매일지 + 결제일 환율(ECB)",
     "method": "이동평균법 추정",
-    "as_of": "2026-11-28 07:15",
+    "as_of": "2026-11-29 07:15",
     "ok": true,
     "stale": false,
     "note": "프로그램이 낸 주문만 포함"
    },
    {
     "label": "키움증권",
-    "realized_krw": -806394,
+    "realized_krw": -804945,
     "n_sells": 10,
     "source": "키움 API (원화 실현손익)",
     "method": "증권사 계산 (계좌 전체)",
-    "as_of": "2026-11-28 07:15",
+    "as_of": "2026-11-29 07:15",
     "ok": true,
     "stale": false,
     "note": ""
@@ -530,7 +530,7 @@
     "n_sells": 4,
     "source": "매매일지 + 결제일 환율(ECB)",
     "method": "이동평균법 추정",
-    "as_of": "2026-11-28 07:15",
+    "as_of": "2026-11-29 07:15",
     "ok": true,
     "stale": false,
     "note": "프로그램이 낸 주문만 포함"
@@ -541,7 +541,7 @@
     "n_sells": 67,
     "source": "메리츠 API (원화 실현손익)",
     "method": "증권사 계산",
-    "as_of": "2026-11-28 07:15",
+    "as_of": "2026-11-29 07:15",
     "ok": true,
     "stale": false,
     "note": ""
@@ -550,51 +550,51 @@
   "manual": [],
   "missing": [],
   "harvest": {
-   "need_krw": 18139795,
+   "need_krw": 18141244,
    "deadline_ny": "2026-12-30",
-   "days_left": 32,
+   "days_left": 31,
    "holdings": [
     {
      "ticker": "SOXL",
      "qty": 762,
      "avg_usd": 68.0973,
-     "price_usd": 32.02,
-     "unreal_krw": -36912058,
-     "loss_per_share_krw": -48441,
+     "price_usd": 36.57,
+     "unreal_krw": -32256783,
+     "loss_per_share_krw": -42332,
      "program": false,
      "basis": "달러 평가손익 × 현재 환율(매수 때 환율 차이는 빠짐)",
      "account": "메리츠증권",
-     "shares_to_offset": 375,
-     "offset_krw": 18165375,
+     "shares_to_offset": 429,
+     "offset_krw": 18160428,
      "tax_if_all": 0
     },
     {
      "ticker": "TQQQ",
      "qty": 435,
      "avg_usd": 61.9827,
-     "price_usd": 45.28,
-     "unreal_krw": -9755629,
-     "loss_per_share_krw": -22427,
+     "price_usd": 48.85,
+     "unreal_krw": -7670483,
+     "loss_per_share_krw": -17633,
      "program": false,
      "basis": "달러 평가손익 × 현재 환율(매수 때 환율 차이는 빠짐)",
      "account": "메리츠증권",
      "shares_to_offset": 435,
-     "offset_krw": 9755629,
-     "tax_if_all": 1844510
+     "offset_krw": 7670355,
+     "tax_if_all": 2303560
     },
     {
      "ticker": "CONL",
      "qty": 578,
      "avg_usd": 9.8345,
-     "price_usd": 1.7185,
-     "unreal_krw": -6291721,
-     "loss_per_share_krw": -10885,
+     "price_usd": 1.695,
+     "unreal_krw": -6298503,
+     "loss_per_share_krw": -10897,
      "program": false,
      "basis": "키움 잔고 원화 평가손익",
      "account": "키움증권",
      "shares_to_offset": 578,
-     "offset_krw": 6291530,
-     "tax_if_all": 2606570
+     "offset_krw": 6298466,
+     "tax_if_all": 2605390
     },
     {
      "ticker": "SOXL",
@@ -608,7 +608,7 @@
      "account": "LS증권",
      "shares_to_offset": 834,
      "offset_krw": 15353940,
-     "tax_if_all": 612820
+     "tax_if_all": 613140
     },
     {
      "ticker": "TQQQ",
@@ -622,24 +622,24 @@
      "account": "나무증권",
      "shares_to_offset": 54,
      "offset_krw": 754650,
-     "tax_if_all": 3824720
+     "tax_if_all": 3825040
     },
     {
      "ticker": "TQQQ",
      "qty": 55,
      "avg_usd": 56.0811,
-     "price_usd": 48.77,
-     "unreal_krw": -556662,
-     "loss_per_share_krw": -10121,
+     "price_usd": 48.85,
+     "unreal_krw": -549806,
+     "loss_per_share_krw": -9996,
      "program": true,
      "basis": "키움 잔고 원화 평가손익",
      "account": "키움증권",
      "shares_to_offset": 55,
-     "offset_krw": 556655,
-     "tax_if_all": 3868280
+     "offset_krw": 549780,
+     "tax_if_all": 3870100
     }
    ],
-   "loss_available_krw": 69624964,
+   "loss_available_krw": 62884469,
    "notes": [
     "추천이 아니라 계산입니다 — 매도 여부는 직접 판단하고, 신고 전 증권사·세무사에게 확인하세요",
     "올해 손실로 잡히려면 뉴욕 12/30 장까지 체결(결제일 기준, 증권사 마감 안내 확인)",
@@ -648,12 +648,12 @@
     "평가손익은 조회 시점 가격·환율 기준 추정이라 실제 매도 손익과 다를 수 있음"
    ]
   },
-  "total_krw": 20639795,
+  "total_krw": 20641244,
   "deduction": 2500000,
-  "taxable": 18139795,
-  "tax_national": 3627950,
-  "tax_local": 362790,
-  "tax": 3990740,
+  "taxable": 18141244,
+  "tax_national": 3628240,
+  "tax_local": 362820,
+  "tax": 3991060,
   "deduction_left": 0,
   "basis": [
    "1~12월 모든 증권사 양도차익 합산(손실은 이익에서 차감, 이월 없음)",
