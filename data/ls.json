@@ -3,9 +3,9 @@
  "label": "LS증권",
  "slug": "ls",
  "mode": "실전투자",
- "updated_at": "2026-11-29 07:15:21",
- "updated_at_iso": "2026-11-29T07:15:21.482477+09:00",
- "now_ny": "2026-11-28 17:15:20 EST",
+ "updated_at": "2026-11-30 07:15:20",
+ "updated_at_iso": "2026-11-30T07:15:20.494825+09:00",
+ "now_ny": "2026-11-29 17:15:19 EST",
  "schedule": {
   "last_run_date": "2026-11-27",
   "last_reconcile_date": "2026-11-28",
@@ -500,7 +500,7 @@
  "bot_username": "hahamusuko_muhan_bot",
  "tax": {
   "year": 2026,
-  "updated_at": "2026-11-29 07:15",
+  "updated_at": "2026-11-30 07:15",
   "accounts": [
    {
     "label": "LS증권",
@@ -508,7 +508,7 @@
     "n_sells": 0,
     "source": "매매일지 + 결제일 환율(ECB)",
     "method": "이동평균법 추정",
-    "as_of": "2026-11-29 07:15",
+    "as_of": "2026-11-30 07:15",
     "ok": true,
     "stale": false,
     "note": "프로그램이 낸 주문만 포함"
@@ -519,7 +519,7 @@
     "n_sells": 10,
     "source": "키움 API (원화 실현손익)",
     "method": "증권사 계산 (계좌 전체)",
-    "as_of": "2026-11-29 07:15",
+    "as_of": "2026-11-30 07:15",
     "ok": true,
     "stale": false,
     "note": ""
@@ -530,7 +530,7 @@
     "n_sells": 4,
     "source": "매매일지 + 결제일 환율(ECB)",
     "method": "이동평균법 추정",
-    "as_of": "2026-11-29 07:15",
+    "as_of": "2026-11-30 07:15",
     "ok": true,
     "stale": false,
     "note": "프로그램이 낸 주문만 포함"
@@ -541,7 +541,7 @@
     "n_sells": 67,
     "source": "메리츠 API (원화 실현손익)",
     "method": "증권사 계산",
-    "as_of": "2026-11-29 07:15",
+    "as_of": "2026-11-30 07:15",
     "ok": true,
     "stale": false,
     "note": ""
@@ -552,7 +552,7 @@
   "harvest": {
    "need_krw": 18141244,
    "deadline_ny": "2026-12-30",
-   "days_left": 31,
+   "days_left": 30,
    "holdings": [
     {
      "ticker": "SOXL",
