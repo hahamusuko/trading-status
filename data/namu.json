@@ -3,13 +3,13 @@
  "label": "나무증권",
  "slug": "namu",
  "mode": "실전투자",
- "updated_at": "2026-12-01 06:10:16",
- "updated_at_iso": "2026-12-01T06:10:16.740799+09:00",
- "now_ny": "2026-11-30 16:10:15 EST",
+ "updated_at": "2026-12-01 18:00:26",
+ "updated_at_iso": "2026-12-01T18:00:26.844555+09:00",
+ "now_ny": "2026-12-01 04:00:25 EST",
  "schedule": {
-  "last_run_date": "2026-11-30",
+  "last_run_date": "2026-12-01",
   "last_reconcile_date": "2026-12-01",
-  "next_daily_run": "2026-12-01 18:00:00 KST",
+  "next_daily_run": "2026-12-02 18:00:00 KST",
   "next_reconcile_run": "2026-12-02 06:10:00 KST",
   "next_preview_run": null
  },
@@ -23,10 +23,10 @@
   "today_buy_attempt": 206.27
  },
  "reconciliation": {
-  "checked_at": "2026-11-30",
-  "real_usd_cash": 1169.97,
-  "local_total_cash": 589.3,
-  "diff": 580.67,
+  "checked_at": "2026-12-01",
+  "real_usd_cash": 1421.58,
+  "local_total_cash": 841.15,
+  "diff": 580.43,
   "rp_mode": null
  },
  "account_snapshot": {
@@ -136,7 +136,32 @@
    "next_cycle": null
   }
  },
- "pending_orders": [],
+ "pending_orders": [
+  {
+   "ticker": "TQQQ",
+   "side": "sell",
+   "tag": "quarter_sell",
+   "order_type": "LOC_SELL_UP",
+   "qty": 12.0,
+   "price": 54.72835693882756
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "buy",
+   "tag": "buy_star_full",
+   "order_type": "LOC_BUY",
+   "qty": 3.0,
+   "price": 54.718357
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "buy",
+   "tag": "ladder_buy",
+   "order_type": "LOC_BUY",
+   "qty": 1.0,
+   "price": 42.11
+  }
+ ],
  "bot_username": "hahamusuko_muhan_bot",
  "tax": null
 }
