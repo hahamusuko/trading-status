@@ -3,24 +3,24 @@
  "label": "나무증권",
  "slug": "namu",
  "mode": "실전투자",
- "updated_at": "2026-12-02 23:35:07",
- "updated_at_iso": "2026-12-02T23:35:07.112931+09:00",
- "now_ny": "2026-12-02 09:35:05 EST",
+ "updated_at": "2026-12-03 06:45:17",
+ "updated_at_iso": "2026-12-03T06:45:17.304710+09:00",
+ "now_ny": "2026-12-02 16:45:16 EST",
  "schedule": {
   "last_run_date": "2026-12-02",
-  "last_reconcile_date": "2026-12-02",
+  "last_reconcile_date": "2026-12-03",
   "next_daily_run": "2026-12-03 18:00:00 KST",
-  "next_reconcile_run": "2026-12-03 06:10:00 KST",
+  "next_reconcile_run": "2026-12-04 06:10:00 KST",
   "next_preview_run": null
  },
  "totals": {
   "principal": 4000.0,
-  "cash": 681.76,
-  "book_value": 3058.84,
+  "cash": 524.95,
+  "book_value": 3215.65,
   "total_value": 3740.6,
-  "unrealized_pl": -296.08,
-  "principal_usage_pct": 76.5,
-  "today_buy_attempt": 203.22
+  "unrealized_pl": -340.8,
+  "principal_usage_pct": 80.4,
+  "today_buy_attempt": 200.77
  },
  "reconciliation": {
   "checked_at": "2026-12-02",
@@ -32,8 +32,8 @@
  "account_snapshot": {
   "monthly_pl_usd": 0.0,
   "yearly_pl_usd": 0.0,
-  "usd_krw_rate": 1333.7,
-  "snapshot_at": "2026-12-02"
+  "usd_krw_rate": 1324.7,
+  "snapshot_at": "2026-12-03"
  },
  "tickers": {
   "TQQQ": {
@@ -41,30 +41,29 @@
    "target_profit_pct": 15.0,
    "division": 20,
    "mode": "general",
-   "T": 16.006832031250003,
-   "qty": 52.0,
-   "avg_price": 58.82375003088213,
-   "last_close": 53.13,
-   "unrealized_pl": -296.08,
-   "unrealized_pl_pct": -9.68,
-   "cash": 681.76,
+   "T": 17.006832031250003,
+   "qty": 55.0,
+   "avg_price": 58.466272756470374,
+   "last_close": 52.27,
+   "unrealized_pl": -340.8,
+   "unrealized_pl_pct": -10.6,
+   "cash": 524.95,
    "principal": 4000.0,
    "initial_principal": 4000.0,
-   "book_value": 3058.84,
+   "book_value": 3215.65,
    "total_value": 3740.6,
    "cycles": 0,
-   "today_buy_attempt": 203.22,
+   "today_buy_attempt": 200.77,
    "buy_halted": false,
    "preview_note": null,
    "phase": "후반전",
-   "star_pct": -9.01,
-   "star_point": 53.5236,
-   "fixed_sell_price": 67.6473,
-   "one_buy_amount": 170.73,
-   "progress_pct": 76.5,
-   "eval_value": 2762.76,
+   "star_pct": -10.51,
+   "star_point": 52.3213,
+   "fixed_sell_price": 67.2362,
+   "one_buy_amount": 175.38,
+   "progress_pct": 80.4,
+   "eval_value": 2874.85,
    "recent_closes": [
-    70.41,
     72.61,
     66.42,
     66.29,
@@ -93,75 +92,51 @@
     45.28,
     48.85,
     50.37,
-    53.13
+    53.13,
+    52.27
    ],
    "orders": [
     {
      "side": "sell",
      "tag": "quarter_sell",
      "order_type": "LOC_SELL_UP",
-     "qty": 13.0,
-     "price": 53.5236,
+     "qty": 14.0,
+     "price": 52.3213,
      "label": "LOC/MOC 매도",
-     "amount": 695.81
+     "amount": 732.5
     },
     {
      "side": "sell",
      "tag": "fixed_sell",
      "order_type": "LIMIT_SELL",
-     "qty": 39.0,
-     "price": 67.6473,
+     "qty": 41.0,
+     "price": 67.2362,
      "label": "지정가 매도",
-     "amount": 2638.24
+     "amount": 2756.68
     },
     {
      "side": "buy",
      "tag": "buy_star_full",
      "order_type": "LOC_BUY",
      "qty": 3.0,
-     "price": 53.5136,
+     "price": 52.3113,
      "label": "별지점 LOC 매수",
-     "amount": 160.54
+     "amount": 156.93
     },
     {
      "side": "buy",
      "tag": "ladder_buy",
      "order_type": "LOC_BUY",
      "qty": 1.0,
-     "price": 42.68,
+     "price": 43.84,
      "label": "폭락장 대비 추가 매수",
-     "amount": 42.68
+     "amount": 43.84
     }
    ],
    "next_cycle": null
   }
  },
- "pending_orders": [
-  {
-   "ticker": "TQQQ",
-   "side": "sell",
-   "tag": "quarter_sell",
-   "order_type": "LOC_SELL_UP",
-   "qty": 13.0,
-   "price": 53.52358424262594
-  },
-  {
-   "ticker": "TQQQ",
-   "side": "buy",
-   "tag": "buy_star_full",
-   "order_type": "LOC_BUY",
-   "qty": 3.0,
-   "price": 53.513584
-  },
-  {
-   "ticker": "TQQQ",
-   "side": "buy",
-   "tag": "ladder_buy",
-   "order_type": "LOC_BUY",
-   "qty": 1.0,
-   "price": 42.68
-  }
- ],
+ "pending_orders": [],
  "bot_username": "hahamusuko_muhan_bot",
  "tax": null
 }
