@@ -3,13 +3,13 @@
  "label": "키움",
  "slug": "kiwoom",
  "mode": "실전투자",
- "updated_at": "2026-12-04 06:10:16",
- "updated_at_iso": "2026-12-04T06:10:16.778925+09:00",
- "now_ny": "2026-12-03 16:10:15 EST",
+ "updated_at": "2026-12-04 18:00:23",
+ "updated_at_iso": "2026-12-04T18:00:23.285462+09:00",
+ "now_ny": "2026-12-04 04:00:17 EST",
  "schedule": {
-  "last_run_date": "2026-12-03",
+  "last_run_date": "2026-12-04",
   "last_reconcile_date": "2026-12-04",
-  "next_daily_run": "2026-12-04 18:00:00 KST",
+  "next_daily_run": "2026-12-07 18:00:00 KST",
   "next_reconcile_run": "2026-12-05 06:10:00 KST",
   "next_preview_run": null
  },
@@ -23,10 +23,10 @@
   "today_buy_attempt": 254.24
  },
  "reconciliation": {
-  "checked_at": "2026-12-03",
-  "real_usd_cash": 1274.45,
-  "local_total_cash": 1291.28,
-  "diff": -16.83,
+  "checked_at": "2026-12-04",
+  "real_usd_cash": 1916.87,
+  "local_total_cash": 1935.32,
+  "diff": -18.45,
   "rp_mode": null
  },
  "account_snapshot": {
@@ -145,7 +145,48 @@
    "next_cycle": null
   }
  },
- "pending_orders": [],
+ "pending_orders": [
+  {
+   "ticker": "TQQQ",
+   "side": "sell",
+   "tag": "quarter_sell",
+   "order_type": "LOC_SELL_UP",
+   "qty": 9.0,
+   "price": 55.48705362947041
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "sell",
+   "tag": "fixed_sell",
+   "order_type": "LIMIT_SELL",
+   "qty": 25.0,
+   "price": 63.88992416509407
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "buy",
+   "tag": "buy_star_full",
+   "order_type": "LOC_BUY",
+   "qty": 3.0,
+   "price": 55.477054
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "buy",
+   "tag": "ladder_buy",
+   "order_type": "LOC_BUY",
+   "qty": 1.0,
+   "price": 48.78
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "buy",
+   "tag": "ladder_buy",
+   "order_type": "LOC_BUY",
+   "qty": 1.0,
+   "price": 39.03
+  }
+ ],
  "bot_username": "hahamusuko_muhan_bot",
  "tax": null
 }
