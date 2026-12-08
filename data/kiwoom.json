@@ -3,13 +3,13 @@
  "label": "키움",
  "slug": "kiwoom",
  "mode": "실전투자",
- "updated_at": "2026-12-08 06:10:18",
- "updated_at_iso": "2026-12-08T06:10:18.906843+09:00",
- "now_ny": "2026-12-07 16:10:17 EST",
+ "updated_at": "2026-12-08 18:00:17",
+ "updated_at_iso": "2026-12-08T18:00:17.609772+09:00",
+ "now_ny": "2026-12-08 04:00:16 EST",
  "schedule": {
-  "last_run_date": "2026-12-07",
+  "last_run_date": "2026-12-08",
   "last_reconcile_date": "2026-12-08",
-  "next_daily_run": "2026-12-08 18:00:00 KST",
+  "next_daily_run": "2026-12-09 18:00:00 KST",
   "next_reconcile_run": "2026-12-09 06:10:00 KST",
   "next_preview_run": null
  },
@@ -23,10 +23,10 @@
   "today_buy_attempt": 282.24
  },
  "reconciliation": {
-  "checked_at": "2026-12-07",
-  "real_usd_cash": 1768.33,
-  "local_total_cash": 1787.15,
-  "diff": -18.82,
+  "checked_at": "2026-12-08",
+  "real_usd_cash": 1579.78,
+  "local_total_cash": 1599.07,
+  "diff": -19.29,
   "rp_mode": null
  },
  "account_snapshot": {
@@ -154,7 +154,56 @@
    "next_cycle": null
   }
  },
- "pending_orders": [],
+ "pending_orders": [
+  {
+   "ticker": "TQQQ",
+   "side": "sell",
+   "tag": "quarter_sell",
+   "order_type": "LOC_SELL_UP",
+   "qty": 10.0,
+   "price": 52.576455821601414
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "sell",
+   "tag": "fixed_sell",
+   "order_type": "LIMIT_SELL",
+   "qty": 31.0,
+   "price": 62.413290771053624
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "buy",
+   "tag": "buy_star_full",
+   "order_type": "LOC_BUY",
+   "qty": 3.0,
+   "price": 52.566456
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "buy",
+   "tag": "ladder_buy",
+   "order_type": "LOC_BUY",
+   "qty": 1.0,
+   "price": 50.49
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "buy",
+   "tag": "ladder_buy",
+   "order_type": "LOC_BUY",
+   "qty": 1.0,
+   "price": 40.39
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "buy",
+   "tag": "ladder_buy",
+   "order_type": "LOC_BUY",
+   "qty": 1.0,
+   "price": 33.66
+  }
+ ],
  "bot_username": "hahamusuko_muhan_bot",
  "tax": null
 }
