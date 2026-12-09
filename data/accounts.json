@@ -11,6 +11,11 @@
    "file": "data/namu.json"
   },
   {
+   "slug": "meritz",
+   "label": "메리츠증권",
+   "file": "data/meritz.json"
+  },
+  {
    "slug": "kiwoom",
    "label": "키움",
    "file": "data/kiwoom.json"
