@@ -3,9 +3,9 @@
  "label": "메리츠증권",
  "slug": "meritz",
  "mode": "실전투자",
- "updated_at": "2026-12-10 18:00:12",
- "updated_at_iso": "2026-12-10T18:00:12.968946+09:00",
- "now_ny": "2026-12-10 04:00:11 EST",
+ "updated_at": "2026-12-10 18:10:08",
+ "updated_at_iso": "2026-12-10T18:10:08.622794+09:00",
+ "now_ny": "2026-12-10 04:10:07 EST",
  "schedule": {
   "last_run_date": "2026-12-10",
   "last_reconcile_date": "2026-12-10",
