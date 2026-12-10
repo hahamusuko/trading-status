@@ -3,9 +3,9 @@
  "label": "LS증권",
  "slug": "ls",
  "mode": "실전투자",
- "updated_at": "2026-12-10 18:00:18",
- "updated_at_iso": "2026-12-10T18:00:18.100223+09:00",
- "now_ny": "2026-12-10 04:00:16 EST",
+ "updated_at": "2026-12-10 18:10:09",
+ "updated_at_iso": "2026-12-10T18:10:09.859955+09:00",
+ "now_ny": "2026-12-10 04:10:08 EST",
  "schedule": {
   "last_run_date": "2026-12-10",
   "last_reconcile_date": "2026-12-10",
