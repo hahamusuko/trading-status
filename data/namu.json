@@ -3,9 +3,9 @@
  "label": "나무증권",
  "slug": "namu",
  "mode": "실전투자",
- "updated_at": "2026-12-10 18:00:24",
- "updated_at_iso": "2026-12-10T18:00:24.183954+09:00",
- "now_ny": "2026-12-10 04:00:22 EST",
+ "updated_at": "2026-12-10 18:10:10",
+ "updated_at_iso": "2026-12-10T18:10:10.242631+09:00",
+ "now_ny": "2026-12-10 04:10:08 EST",
  "schedule": {
   "last_run_date": "2026-12-10",
   "last_reconcile_date": "2026-12-10",
