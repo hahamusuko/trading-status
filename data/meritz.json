@@ -3,24 +3,24 @@
  "label": "메리츠증권",
  "slug": "meritz",
  "mode": "실전투자",
- "updated_at": "2026-12-14 23:35:10",
- "updated_at_iso": "2026-12-14T23:35:10.689337+09:00",
- "now_ny": "2026-12-14 09:35:09 EST",
+ "updated_at": "2026-12-15 06:10:16",
+ "updated_at_iso": "2026-12-15T06:10:16.876095+09:00",
+ "now_ny": "2026-12-14 16:10:15 EST",
  "schedule": {
   "last_run_date": "2026-12-14",
-  "last_reconcile_date": "2026-12-12",
+  "last_reconcile_date": "2026-12-15",
   "next_daily_run": "2026-12-15 18:00:00 KST",
-  "next_reconcile_run": "2026-12-15 06:10:00 KST",
+  "next_reconcile_run": "2026-12-16 06:10:00 KST",
   "next_preview_run": null
  },
  "totals": {
   "principal": 94954.63,
-  "cash": 2563.07,
-  "book_value": 90843.66,
+  "cash": 1943.54,
+  "book_value": 91463.19,
   "total_value": 93406.73,
-  "unrealized_pl": -33373.37,
-  "principal_usage_pct": 95.7,
-  "today_buy_attempt": 842.81
+  "unrealized_pl": -37436.01,
+  "principal_usage_pct": 96.3,
+  "today_buy_attempt": 643.74
  },
  "reconciliation": {
   "checked_at": "2026-12-14",
@@ -32,8 +32,8 @@
  "account_snapshot": {
   "monthly_pl_usd": 0.0,
   "yearly_pl_usd": 0.0,
-  "usd_krw_rate": 1319.6,
-  "snapshot_at": "2026-12-12"
+  "usd_krw_rate": 1331.5,
+  "snapshot_at": "2026-12-15"
  },
  "tickers": {
   "TQQQ": {
@@ -41,30 +41,29 @@
    "target_profit_pct": 15.0,
    "division": 40,
    "mode": "exhausted",
-   "T": 38.56946094062499,
-   "qty": 481.0,
-   "avg_price": 60.403936382536386,
-   "last_close": 45.92,
-   "unrealized_pl": -6966.77,
-   "unrealized_pl_pct": -23.98,
-   "cash": 936.68,
+   "T": 38.927095705468744,
+   "qty": 486.0,
+   "avg_price": 60.2357888888889,
+   "last_close": 44.06,
+   "unrealized_pl": -7861.43,
+   "unrealized_pl_pct": -26.85,
+   "cash": 716.38,
    "principal": 30273.69,
    "initial_principal": 30273.69,
-   "book_value": 29054.29,
+   "book_value": 29274.59,
    "total_value": 29990.97,
    "cycles": 0,
-   "today_buy_attempt": 306.96,
+   "today_buy_attempt": 219.55,
    "buy_halted": false,
    "preview_note": null,
    "phase": "리버스모드",
    "star_pct": null,
-   "star_point": 46.926,
-   "fixed_sell_price": 69.4645,
-   "one_buy_amount": 234.17,
-   "progress_pct": 96.0,
-   "eval_value": 22087.52,
+   "star_point": 46.334,
+   "fixed_sell_price": 69.2712,
+   "one_buy_amount": 179.09,
+   "progress_pct": 96.7,
+   "eval_value": 21413.16,
    "recent_closes": [
-    62.01,
     59.46,
     60.55,
     62.24,
@@ -93,7 +92,8 @@
     48.19,
     49.12,
     44.38,
-    45.92
+    45.92,
+    44.06
    ],
    "orders": [
     {
@@ -101,45 +101,36 @@
      "tag": "reverse_sell",
      "order_type": "LOC_SELL_UP",
      "qty": 24.0,
-     "price": 46.926,
+     "price": 46.334,
      "label": "LOC/MOC 매도",
-     "amount": 1126.22
+     "amount": 1112.02
     },
     {
      "side": "buy",
      "tag": "reverse_buy",
      "order_type": "LOC_BUY",
-     "qty": 4.0,
-     "price": 46.916,
+     "qty": 3.0,
+     "price": 46.324,
      "label": "쿼터매수 (5일평균 LOC)",
-     "amount": 187.66
+     "amount": 138.97
     },
     {
      "side": "buy",
      "tag": "ladder_buy",
      "order_type": "LOC_BUY",
      "qty": 1.0,
-     "price": 46.83,
+     "price": 44.77,
      "label": "폭락장 대비 추가 매수",
-     "amount": 46.83
+     "amount": 44.77
     },
     {
      "side": "buy",
      "tag": "ladder_buy",
      "order_type": "LOC_BUY",
      "qty": 1.0,
-     "price": 39.02,
+     "price": 35.81,
      "label": "폭락장 대비 추가 매수",
-     "amount": 39.02
-    },
-    {
-     "side": "buy",
-     "tag": "ladder_buy",
-     "order_type": "LOC_BUY",
-     "qty": 1.0,
-     "price": 33.45,
-     "label": "폭락장 대비 추가 매수",
-     "amount": 33.45
+     "amount": 35.81
     }
    ],
    "next_cycle": null
@@ -149,30 +140,29 @@
    "target_profit_pct": 20.0,
    "division": 40,
    "mode": "exhausted",
-   "T": 38.569458803124995,
-   "qty": 1049.0,
-   "avg_price": 58.903112869399415,
-   "last_close": 33.73,
-   "unrealized_pl": -26406.6,
-   "unrealized_pl_pct": -42.74,
-   "cash": 1626.39,
+   "T": 38.927094102343744,
+   "qty": 1062.0,
+   "avg_price": 58.557999435028236,
+   "last_close": 30.71,
+   "unrealized_pl": -29574.58,
+   "unrealized_pl_pct": -47.56,
+   "cash": 1227.16,
    "principal": 64680.94,
    "initial_principal": 64680.94,
-   "book_value": 61789.37,
+   "book_value": 62188.6,
    "total_value": 63415.76,
    "cycles": 0,
-   "today_buy_attempt": 535.85,
+   "today_buy_attempt": 424.19,
    "buy_halted": false,
    "preview_note": null,
    "phase": "리버스모드",
    "star_pct": null,
-   "star_point": 33.27,
-   "fixed_sell_price": 70.6837,
-   "one_buy_amount": 406.6,
-   "progress_pct": 95.5,
-   "eval_value": 35382.77,
+   "star_point": 32.74,
+   "fixed_sell_price": 70.2696,
+   "one_buy_amount": 306.79,
+   "progress_pct": 96.1,
+   "eval_value": 32614.02,
    "recent_closes": [
-    77.05,
     68.17,
     73.12,
     66.68,
@@ -201,174 +191,78 @@
     32.65,
     36.05,
     30.56,
-    33.73
+    33.73,
+    30.71
    ],
    "orders": [
     {
      "side": "sell",
      "tag": "reverse_sell",
      "order_type": "LOC_SELL_UP",
-     "qty": 52.0,
-     "price": 33.27,
+     "qty": 53.0,
+     "price": 32.74,
      "label": "LOC/MOC 매도",
-     "amount": 1730.04
+     "amount": 1735.22
     },
     {
      "side": "buy",
      "tag": "reverse_buy",
      "order_type": "LOC_BUY",
-     "qty": 12.0,
-     "price": 33.26,
+     "qty": 9.0,
+     "price": 32.73,
      "label": "쿼터매수 (5일평균 LOC)",
-     "amount": 399.12
+     "amount": 294.57
     },
     {
      "side": "buy",
      "tag": "ladder_buy",
      "order_type": "LOC_BUY",
      "qty": 1.0,
-     "price": 31.27,
+     "price": 30.67,
      "label": "폭락장 대비 추가 매수",
-     "amount": 31.27
+     "amount": 30.67
     },
     {
      "side": "buy",
      "tag": "ladder_buy",
      "order_type": "LOC_BUY",
      "qty": 1.0,
-     "price": 29.04,
+     "price": 27.89,
      "label": "폭락장 대비 추가 매수",
-     "amount": 29.04
+     "amount": 27.89
     },
     {
      "side": "buy",
      "tag": "ladder_buy",
      "order_type": "LOC_BUY",
      "qty": 1.0,
-     "price": 27.1,
+     "price": 25.56,
      "label": "폭락장 대비 추가 매수",
-     "amount": 27.1
+     "amount": 25.56
     },
     {
      "side": "buy",
      "tag": "ladder_buy",
      "order_type": "LOC_BUY",
      "qty": 1.0,
-     "price": 25.41,
+     "price": 23.59,
      "label": "폭락장 대비 추가 매수",
-     "amount": 25.41
+     "amount": 23.59
     },
     {
      "side": "buy",
      "tag": "ladder_buy",
      "order_type": "LOC_BUY",
      "qty": 1.0,
-     "price": 23.91,
+     "price": 21.91,
      "label": "폭락장 대비 추가 매수",
-     "amount": 23.91
+     "amount": 21.91
     }
    ],
    "next_cycle": null
   }
  },
- "pending_orders": [
-  {
-   "ticker": "TQQQ",
-   "side": "sell",
-   "tag": "reverse_sell",
-   "order_type": "LOC_SELL_UP",
-   "qty": 24.0,
-   "price": 46.926
-  },
-  {
-   "ticker": "TQQQ",
-   "side": "buy",
-   "tag": "reverse_buy",
-   "order_type": "LOC_BUY",
-   "qty": 4.0,
-   "price": 46.916
-  },
-  {
-   "ticker": "TQQQ",
-   "side": "buy",
-   "tag": "ladder_buy",
-   "order_type": "LOC_BUY",
-   "qty": 1.0,
-   "price": 46.83
-  },
-  {
-   "ticker": "TQQQ",
-   "side": "buy",
-   "tag": "ladder_buy",
-   "order_type": "LOC_BUY",
-   "qty": 1.0,
-   "price": 39.02
-  },
-  {
-   "ticker": "TQQQ",
-   "side": "buy",
-   "tag": "ladder_buy",
-   "order_type": "LOC_BUY",
-   "qty": 1.0,
-   "price": 33.45
-  },
-  {
-   "ticker": "SOXL",
-   "side": "sell",
-   "tag": "reverse_sell",
-   "order_type": "LOC_SELL_UP",
-   "qty": 52.0,
-   "price": 33.269999999999996
-  },
-  {
-   "ticker": "SOXL",
-   "side": "buy",
-   "tag": "reverse_buy",
-   "order_type": "LOC_BUY",
-   "qty": 12.0,
-   "price": 33.26
-  },
-  {
-   "ticker": "SOXL",
-   "side": "buy",
-   "tag": "ladder_buy",
-   "order_type": "LOC_BUY",
-   "qty": 1.0,
-   "price": 31.27
-  },
-  {
-   "ticker": "SOXL",
-   "side": "buy",
-   "tag": "ladder_buy",
-   "order_type": "LOC_BUY",
-   "qty": 1.0,
-   "price": 29.04
-  },
-  {
-   "ticker": "SOXL",
-   "side": "buy",
-   "tag": "ladder_buy",
-   "order_type": "LOC_BUY",
-   "qty": 1.0,
-   "price": 27.1
-  },
-  {
-   "ticker": "SOXL",
-   "side": "buy",
-   "tag": "ladder_buy",
-   "order_type": "LOC_BUY",
-   "qty": 1.0,
-   "price": 25.41
-  },
-  {
-   "ticker": "SOXL",
-   "side": "buy",
-   "tag": "ladder_buy",
-   "order_type": "LOC_BUY",
-   "qty": 1.0,
-   "price": 23.91
-  }
- ],
+ "pending_orders": [],
  "bot_username": "hahamusuko_muhan_bot",
  "tax": null
 }
