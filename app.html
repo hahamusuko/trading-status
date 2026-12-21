@@ -58,6 +58,7 @@
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; min-width: 0; }
   .kpi .l { color: var(--muted); font-size: 12px; }
   .kpi .v { font-size: 18px; font-weight: 700; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+  .kpi .v .w { font-size: 12px; font-weight: 500; color: var(--muted); }
   .kpi .s { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
   .row2 { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); margin-bottom: 12px; }
   .card h3 { font-size: 14px; margin: 0 0 8px; }
@@ -158,6 +159,9 @@ const usd = (v, d = 2) => num(v) === null ? '-' : (num(v) < 0 ? '-$' : '$') + Ma
 const px = v => num(v) === null ? '-' : (num(v) < 1 ? num(v).toFixed(4) : num(v).toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2}));
 const pct = (v, d = 1) => num(v) === null ? '-' : `${num(v) > 0 ? '+' : ''}${num(v).toFixed(d)}%`;
 const sgn = v => num(v) === null ? '' : (num(v) > 0 ? 'up' : (num(v) < 0 ? 'down' : ''));
+// 원화 환산 (요약 카드, 2026-12-21): 달러 아래 괄호, 원 단위 반올림. 환율이 없으면 표시 안 함
+const krw = (v, rate) => (num(v) === null || !num(rate)) ? '' : `<div class="w">(${num(v) * num(rate) < 0 ? '-' : ''}${Math.round(Math.abs(num(v) * num(rate))).toLocaleString('ko-KR')}원)</div>`;
+const usdKrw = (v, rate) => usd(v) + krw(v, rate);
 const qty = v => num(v) === null ? '-' : Number(num(v).toFixed(4)).toLocaleString('en-US');
 
 function kpi(label, value, sub = '', cls = '') {
@@ -415,9 +419,13 @@ function accountSection(a) {
   const principal = sum('principal'), cash = sum('cash'), book = sum('book_value'), evalv = sum('eval_value');
   const total = cash + evalv, pl = evalv - book, plPct = book ? pl / book * 100 : null;
   const ret = principal ? (total - principal) / principal * 100 : null;
+  // 이번 사이클 손익 = (잔금 + 보유 평가) − 이번 사이클 원금, 총 누적 = 끝난 사이클 손익 합 + 이번 사이클
+  const cyclePl = total - principal, closedPl = sum('closed_cycles_pl'), closedN = sum('closed_cycles_n');
+  const cumPl = closedPl + cyclePl;
   const age = ageText(a.updated_at_iso);
   const isMock = String(a.mode || '').includes('모의');
   const s = a.schedule || {}, r = a.reconciliation, snap = a.account_snapshot;
+  const fx = snap && num(snap.usd_krw_rate) ? num(snap.usd_krw_rate) : null;
   let recon = '<div class="note">아직 점검 기록이 없습니다.</div>';
   if (r) {
     const tol = Math.max(5, (num(r.local_total_cash) || 0) * 0.01), off = Math.abs(num(r.diff) || 0) > tol;
@@ -444,13 +452,15 @@ function accountSection(a) {
       <span class="badge ${age.cls}">갱신 ${esc(a.updated_at)} KST · ${age.text}</span></div>
     ${age.cls === 'b-bad' ? '<div class="alert bad">데이터가 오래됐습니다. 자동매매 프로그램이 멈췄는지 확인해 주세요.</div>' : ''}
     <div class="grid">
-      ${kpi('총 원금', usd(principal))}
-      ${kpi('총 평가금액', usd(total), `원금 대비 <span class="${sgn(ret)}">${pct(ret, 2)}</span>`)}
-      ${kpi('평가손익', usd(pl), `<span class="${sgn(pl)}">${pct(plPct, 2)}</span> (매입금액 대비)`, sgn(pl))}
-      ${kpi('현금 (잔금 합계)', usd(cash))}
-      ${kpi('매입금액', usd(book), `원금의 ${principal ? (book / principal * 100).toFixed(1) : '-'}% 투입`)}
-      ${kpi('다음 매수 주문 합계', usd(a.totals && a.totals.today_buy_attempt), '체결 여부와 무관한 최대치')}
+      ${kpi('총 원금 (이번 사이클)', usdKrw(principal, fx))}
+      ${kpi('총 평가금액', usdKrw(total, fx), `원금 대비 <span class="${sgn(ret)}">${pct(ret, 2)}</span>`)}
+      ${kpi('손익 (이번 사이클)', usdKrw(cyclePl, fx), `<span class="${sgn(ret)}">${pct(ret, 2)}</span> · 보유분 평가손익 <span class="${sgn(pl)}">${usd(pl)} (${pct(plPct, 2)})</span>`, sgn(cyclePl))}
+      ${kpi('손익 (총 누적)', usdKrw(cumPl, fx), closedN ? `끝난 사이클 ${closedN}회 <span class="${sgn(closedPl)}">${usd(closedPl)}</span> + 이번 사이클` : '끝난 사이클 없음 — 이번 사이클과 같음', sgn(cumPl))}
+      ${kpi('현금 (잔금 합계)', usdKrw(cash, fx))}
+      ${kpi('매입금액', usdKrw(book, fx), `원금의 ${principal ? (book / principal * 100).toFixed(1) : '-'}% 투입`)}
+      ${kpi('다음 매수 주문 합계', usdKrw(a.totals && a.totals.today_buy_attempt, fx), '체결 여부와 무관한 최대치')}
     </div>
+    ${fx ? `<div class="note">원화는 환율 ${Number(fx).toLocaleString('ko-KR')}원(${esc((snap && snap.snapshot_at) || '-')} 증권사 조회) 기준 환산입니다. 손익은 프로그램 계산값(수수료 미반영)입니다.</div>` : ''}
     <div class="row2">
       <div class="card"><h3>일정 (한국시간)</h3><dl class="kv">
         <dt>마지막 주문 제출</dt><dd>${esc(s.last_run_date || '-')}</dd>
