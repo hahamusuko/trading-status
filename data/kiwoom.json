@@ -3,13 +3,13 @@
  "label": "키움",
  "slug": "kiwoom",
  "mode": "실전투자",
- "updated_at": "2026-12-23 06:10:22",
- "updated_at_iso": "2026-12-23T06:10:22.246955+09:00",
- "now_ny": "2026-12-22 16:10:20 EST",
+ "updated_at": "2026-12-23 18:00:24",
+ "updated_at_iso": "2026-12-23T18:00:24.971445+09:00",
+ "now_ny": "2026-12-23 04:00:14 EST",
  "schedule": {
-  "last_run_date": "2026-12-22",
+  "last_run_date": "2026-12-23",
   "last_reconcile_date": "2026-12-23",
-  "next_daily_run": "2026-12-23 18:00:00 KST",
+  "next_daily_run": "2026-12-24 18:00:00 KST",
   "next_reconcile_run": "2026-12-24 06:10:00 KST",
   "next_preview_run": null
  },
@@ -23,10 +23,10 @@
   "today_buy_attempt": 242.94
  },
  "reconciliation": {
-  "checked_at": "2026-12-22",
-  "real_usd_cash": 2684.92,
-  "local_total_cash": 2712.71,
-  "diff": -27.79,
+  "checked_at": "2026-12-23",
+  "real_usd_cash": 2632.71,
+  "local_total_cash": 2660.63,
+  "diff": -27.92,
   "rp_mode": null
  },
  "account_snapshot": {
@@ -156,7 +156,56 @@
    "closed_cycles_pl": 0
   }
  },
- "pending_orders": [],
- "bot_username": "hahamusuko_muhan_bot",
+ "pending_orders": [
+  {
+   "ticker": "TQQQ",
+   "side": "sell",
+   "tag": "quarter_sell",
+   "order_type": "LOC_SELL_UP",
+   "qty": 6.0,
+   "price": 53.95069846826252
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "sell",
+   "tag": "fixed_sell",
+   "order_type": "LIMIT_SELL",
+   "qty": 16.0,
+   "price": 58.71559390762889
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "buy",
+   "tag": "buy_avg_half",
+   "order_type": "LOC_BUY",
+   "qty": 2.0,
+   "price": 51.05703818054687
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "buy",
+   "tag": "buy_star_half",
+   "order_type": "LOC_BUY",
+   "qty": 1.0,
+   "price": 53.940698
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "buy",
+   "tag": "ladder_buy",
+   "order_type": "LOC_BUY",
+   "qty": 1.0,
+   "price": 48.27
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "buy",
+   "tag": "ladder_buy",
+   "order_type": "LOC_BUY",
+   "qty": 1.0,
+   "price": 38.62
+  }
+ ],
+ "bot_username": null,
  "tax": null
 }
