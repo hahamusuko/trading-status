@@ -3,9 +3,9 @@
  "label": "LS증권",
  "slug": "ls",
  "mode": "실전투자",
- "updated_at": "2026-12-23 07:15:19",
- "updated_at_iso": "2026-12-23T07:15:19.348613+09:00",
- "now_ny": "2026-12-22 17:15:18 EST",
+ "updated_at": "2026-12-23 09:10:22",
+ "updated_at_iso": "2026-12-23T09:10:22.385030+09:00",
+ "now_ny": "2026-12-22 19:10:21 EST",
  "schedule": {
   "last_run_date": "2026-12-22",
   "last_reconcile_date": "2026-12-22",
@@ -32,7 +32,7 @@
  "account_snapshot": {
   "monthly_pl_usd": 0.0,
   "yearly_pl_usd": 0.0,
-  "usd_krw_rate": 1337.2,
+  "usd_krw_rate": 1337.6,
   "snapshot_at": "2026-12-23"
  },
  "tickers": {
