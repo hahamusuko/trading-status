@@ -3,9 +3,9 @@
  "label": "키움",
  "slug": "kiwoom",
  "mode": "실전투자",
- "updated_at": "2026-12-23 18:00:24",
- "updated_at_iso": "2026-12-23T18:00:24.971445+09:00",
- "now_ny": "2026-12-23 04:00:14 EST",
+ "updated_at": "2026-12-23 18:10:08",
+ "updated_at_iso": "2026-12-23T18:10:08.374954+09:00",
+ "now_ny": "2026-12-23 04:10:06 EST",
  "schedule": {
   "last_run_date": "2026-12-23",
   "last_reconcile_date": "2026-12-23",
@@ -206,6 +206,6 @@
    "price": 38.62
   }
  ],
- "bot_username": null,
+ "bot_username": "hahamusuko_muhan_bot",
  "tax": null
 }
