@@ -3,9 +3,9 @@
  "label": "메리츠증권",
  "slug": "meritz",
  "mode": "실전투자",
- "updated_at": "2026-12-24 06:10:26",
- "updated_at_iso": "2026-12-24T06:10:26.967815+09:00",
- "now_ny": "2026-12-23 16:10:25 EST",
+ "updated_at": "2026-12-24 09:10:07",
+ "updated_at_iso": "2026-12-24T09:10:07.096108+09:00",
+ "now_ny": "2026-12-23 19:10:05 EST",
  "schedule": {
   "last_run_date": "2026-12-23",
   "last_reconcile_date": "2026-12-23",
@@ -32,7 +32,7 @@
  "account_snapshot": {
   "monthly_pl_usd": 0.0,
   "yearly_pl_usd": 0.0,
-  "usd_krw_rate": 1337.6,
+  "usd_krw_rate": 1338.2,
   "snapshot_at": "2026-12-24"
  },
  "tickers": {
