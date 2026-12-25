@@ -113,6 +113,13 @@
   .nc input, .nc select { width: 100%; height: 40px; font-size: 16px; border: 1px solid var(--line); border-radius: 8px;
                           background: var(--bg); color: var(--ink); padding: 0 10px; }
   .nc .sum { border-top: 1px solid var(--line); margin-top: 4px; padding-top: 6px; font-weight: 700; }
+  .hv-item { display: flex; align-items: center; gap: 6px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+  .nc .hv-item .hn { flex: 1; min-width: 0; display: flex; align-items: center; gap: 8px; margin: 0; color: inherit; font-size: 13px; }
+  .nc .hv-item .hc { width: 20px; height: 20px; flex: none; margin: 0; }
+  .nc .hv-item .hq { width: 72px; flex: none; text-align: right; padding: 0 6px; }
+  .hv-item .hg { width: 92px; flex: none; text-align: right; font-size: 13px; font-variant-numeric: tabular-nums; }
+  .hv-item.off .hg { opacity: .45; }
+  .hv-btn { display: flex; gap: 8px; }
   .nc button.go { width: 100%; height: 44px; margin-top: 12px; border: 0; border-radius: 10px; background: var(--accent);
                   color: #fff; font-size: 15px; font-weight: 700; cursor: pointer; }
   .nc button.sub2 { width: 100%; height: 38px; margin-top: 8px; border: 1px solid var(--line); border-radius: 10px;
@@ -334,7 +341,7 @@ function txSend(op, id) {
   setTimeout(load, 1500);
 }
 function txStartEdit(id) { txEdit = id; load(); }
-// 절세 계산 (추천 아님): 고른 보유분을 N주 팔아 손실을 확정하면 세액이 얼마가 되는지
+// 절세 계산 (추천 아님): 고른 보유분들을 각각 N주 팔아 손익을 확정하면 세액이 얼마가 되는지
 const DEDUCT = 2500000;
 function taxOf(total) { const tb = Math.max(total - DEDUCT, 0); const n = Math.floor(tb * 0.2 / 10) * 10; return n + Math.floor(n * 0.1 / 10) * 10; }
 let hvTotal = 0, hvRows = [];
@@ -347,13 +354,39 @@ function fifoGain(steps, n) {
   }
   return pg;
 }
+// 종목마다 체크 + 매도 주수 → 고른 것을 모두 합쳐 계산 (2026-12-25). 새로고침(5분)에도 고른 값은 유지
+const hvSel = {};   // {'계좌|종목': {on, q}}
+const hvKey = r => `${r.account}|${r.ticker}`;
+const hvState = r => hvSel[hvKey(r)] || (hvSel[hvKey(r)] = {on: false, q: String(Math.floor(num(r.shares_to_offset) || num(r.qty) || 0))});
+function hvQty(r) { return Math.max(0, Math.min(parseInt(hvState(r).q, 10) || 0, num(r.qty) || 0)); }
+function hvGain(r) { const q = hvQty(r); return Math.round(r.fifo && r.fifo.length ? fifoGain(r.fifo, q) : q * r.loss_per_share_krw); }
+function hvSet(i, k, v) {
+  const st = hvState(hvRows[i]);
+  st[k] = v;
+  if (k === 'q') { st.on = (parseInt(v, 10) || 0) > 0; }                       // 주수를 넣으면 자동으로 선택
+  else if (v && !(parseInt(st.q, 10) > 0)) st.q = String(Math.floor(num(hvRows[i].qty) || 0));
+  hvCalc();
+}
+function hvAll(on) { hvRows.forEach(r => { const st = hvState(r); st.on = on; if (on) st.q = String(Math.floor(num(r.qty) || 0)); }); hvCalc(); }
 function hvCalc() {
   const box = document.getElementById('hv-calc');
-  if (!box || !box.querySelector('.hs')) return;
-  const r = hvRows[parseInt(box.querySelector('.hs').value, 10)];
-  const q = Math.max(0, Math.min(parseInt(box.querySelector('.hq').value, 10) || 0, r ? r.qty : 0));
-  const loss = r ? Math.round(r.fifo ? fifoGain(r.fifo, q) : q * r.loss_per_share_krw) : 0;
-  box.querySelector('.hr').innerHTML = r ? `확정 손실 약 <b>${won(loss)}</b> → 합계 ${won(hvTotal + loss)} → 예상 세액 <b>${won(taxOf(hvTotal + loss))}</b>` : '-';
+  if (!box || !box.querySelector('.hr')) return;
+  let sum = 0, n = 0;
+  hvRows.forEach((r, i) => {
+    const st = hvState(r), el = box.querySelector(`.hv-item[data-i="${i}"]`), g = hvGain(r);
+    const c = el.querySelector('.hc'), q = el.querySelector('.hq'), out = el.querySelector('.hg');
+    c.checked = st.on;
+    if (document.activeElement !== q) { if (parseInt(st.q, 10) > num(r.qty)) st.q = String(Math.floor(num(r.qty))); q.value = st.q; }                          // 입력 중인 칸은 건드리지 않는다
+    el.classList.toggle('off', !st.on);
+    out.className = `hg ${st.on ? sgn(g) : ''}`;
+    out.textContent = won(g);
+    if (st.on) { sum += g; n += 1; }
+  });
+  const total = hvTotal + sum, before = taxOf(hvTotal), after = taxOf(total);
+  box.querySelector('.hr').innerHTML = `<dl class="kv"><dt>올해 확정 손익 (지금)</dt><dd class="${sgn(hvTotal)}">${won(hvTotal)}</dd>
+    <dt>고른 ${n}종목 매도 손익</dt><dd class="${sgn(sum)}">${won(sum)}</dd>
+    <dt>매도 후 합계</dt><dd class="${sgn(total)}"><b>${won(total)}</b></dd>
+    <dt>예상 세액</dt><dd><b>${won(after)}</b>${after !== before ? ` <span class="note">(지금 ${won(before)})</span>` : ''}</dd></dl>`;
 }
 function harvestCard(t) {
   const h = t.harvest;
@@ -362,16 +395,20 @@ function harvestCard(t) {
   const urgent = h.days_left <= 7 ? 'b-bad' : (h.days_left <= 21 ? 'b-warn' : 'b-chip');
   const rows = hvRows.length ? `<div class="scroll"><table><thead><tr><th>계좌·종목</th><th></th><th>평가손익</th><th>주당</th><th>상쇄 주수</th></tr></thead><tbody>${hvRows.map(r => `<tr>
       <td>${esc(r.account)} <b>${esc(r.ticker)}</b><br><span class="note">${esc(r.qty)}주${r.program ? ' · <span class="badge b-warn">프로그램 운용</span>' : ''}</span></td><td></td>
-      <td class="down">${won(r.unreal_krw)}</td><td>${won(r.loss_per_share_krw)}</td>
+      <td class="${sgn(r.unreal_krw)}">${won(r.unreal_krw)}</td><td>${won(r.loss_per_share_krw)}</td>
       <td>${h.need_krw ? ((r.short !== undefined ? r.short : (r.shares_to_offset >= r.qty && -r.unreal_krw < h.need_krw)) ? `${r.shares_to_offset >= r.qty ? '전부(' + esc(r.qty) + ')' : esc(r.shares_to_offset) + '주'} <span class="note">부족</span>` : `${esc(r.shares_to_offset)}주`) : '-'}</td></tr>`).join('')}</tbody></table></div>`
     : '<div class="note">평가손실이 난 보유 종목이 없습니다.</div>';
   return `<div class="card nc" style="margin-top:12px" id="hv-calc"><h3>💡 절세 계산 <span class="badge ${urgent}">결제 마감 뉴욕 ${esc(h.deadline_ny)} · ${esc(h.days_left)}일 남음</span></h3>
     <dl class="kv"><dt>세금 0원까지 상쇄할 손실</dt><dd><b>${won(h.need_krw)}</b></dd><dt>지금 평가손실 합계</dt><dd class="down">${won(-h.loss_available_krw)}</dd></dl>
     ${rows}
     <div class="note">'상쇄 주수'는 그 종목 하나로 ${won(h.need_krw)}을 채울 때 필요한 주수입니다(선입선출 — 먼저 산 것부터 팔림). '주당'은 평균입니다. 위쪽이 프로그램 밖 보유분입니다.</div>
-    ${hvRows.length ? `<label>계산해 보기</label><select class="hs" onchange="hvCalc()">${hvRows.map((r, i) => `<option value="${i}">${esc(r.account)} ${esc(r.ticker)} (${esc(r.qty)}주)</option>`).join('')}</select>
-    <label>매도 주수</label><input class="hq" type="number" inputmode="numeric" min="0" value="${esc(hvRows[0].shares_to_offset || 0)}" oninput="hvCalc()">
-    <div style="margin-top:8px;font-size:13px"><span class="hr"></span></div>` : ''}
+    ${hvRows.length ? `<label>계산해 보기 — 팔아 볼 종목을 모두 고르세요</label>
+    ${hvRows.map((r, i) => `<div class="hv-item" data-i="${i}">
+      <label class="hn"><input class="hc" type="checkbox" onchange="hvSet(${i},'on',this.checked)"><span>${esc(r.account)} <b>${esc(r.ticker)}</b><br><span class="note">보유 ${esc(r.qty)}주</span></span></label>
+      <input class="hq" type="number" inputmode="numeric" min="0" max="${esc(r.qty)}" aria-label="${esc(r.account)} ${esc(r.ticker)} 매도 주수" oninput="hvSet(${i},'q',this.value)" onblur="hvCalc()"><span class="note">주</span>
+      <span class="hg"></span></div>`).join('')}
+    <div class="hv-btn"><button class="sub2" onclick="hvAll(true)">모두 전량 선택</button><button class="sub2" onclick="hvAll(false)">선택 해제</button></div>
+    <div class="hr" style="margin-top:10px"></div>` : ''}
     <ul class="note" style="padding-left:18px;margin:10px 0 0">${(h.notes || []).map(n => `<li>${esc(n)}</li>`).join('')}</ul></div>`;
 }
 function taxSection(t, bot) {
