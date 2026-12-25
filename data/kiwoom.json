@@ -3,14 +3,14 @@
  "label": "키움",
  "slug": "kiwoom",
  "mode": "실전투자",
- "updated_at": "2026-12-25 06:10:23",
- "updated_at_iso": "2026-12-25T06:10:23.190416+09:00",
- "now_ny": "2026-12-24 16:10:21 EST",
+ "updated_at": "2026-12-26 06:10:09",
+ "updated_at_iso": "2026-12-26T06:10:09.173633+09:00",
+ "now_ny": "2026-12-25 16:10:07 EST",
  "schedule": {
   "last_run_date": "2026-12-24",
-  "last_reconcile_date": "2026-12-25",
-  "next_daily_run": "2026-12-25 18:00:00 KST",
-  "next_reconcile_run": "2026-12-26 06:10:00 KST",
+  "last_reconcile_date": "2026-12-26",
+  "next_daily_run": "2026-12-28 18:00:00 KST",
+  "next_reconcile_run": "2026-12-29 06:10:00 KST",
   "next_preview_run": null
  },
  "totals": {
@@ -32,8 +32,8 @@
  "account_snapshot": {
   "monthly_pl_usd": -103.3313,
   "yearly_pl_usd": -706.7171,
-  "usd_krw_rate": 1320.5,
-  "snapshot_at": "2026-12-25"
+  "usd_krw_rate": 1323.0,
+  "snapshot_at": "2026-12-26"
  },
  "tickers": {
   "TQQQ": {
