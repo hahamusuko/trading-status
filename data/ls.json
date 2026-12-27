@@ -3,9 +3,9 @@
  "label": "LS증권",
  "slug": "ls",
  "mode": "실전투자",
- "updated_at": "2026-12-27 07:15:21",
- "updated_at_iso": "2026-12-27T07:15:21.071774+09:00",
- "now_ny": "2026-12-26 17:15:19 EST",
+ "updated_at": "2026-12-28 07:15:20",
+ "updated_at_iso": "2026-12-28T07:15:20.808961+09:00",
+ "now_ny": "2026-12-27 17:15:19 EST",
  "schedule": {
   "last_run_date": "2026-12-24",
   "last_reconcile_date": "2026-12-26",
@@ -421,7 +421,7 @@
  "bot_username": "hahamusuko_muhan_bot",
  "tax": {
   "year": 2026,
-  "updated_at": "2026-12-27 07:15",
+  "updated_at": "2026-12-28 07:15",
   "accounts": [
    {
     "label": "LS증권",
@@ -429,7 +429,7 @@
     "n_sells": 3,
     "source": "매매일지 + 결제일 환율(ECB)",
     "method": "선입선출법(증권사 양도세 조회 방식)",
-    "as_of": "2026-12-27 07:15",
+    "as_of": "2026-12-28 07:15",
     "ok": true,
     "stale": false,
     "note": "프로그램이 낸 주문만 포함"
@@ -440,7 +440,7 @@
     "n_sells": 22,
     "source": "키움 거래내역 API + 결제일 환율(ECB)",
     "method": "선입선출법(증권사 양도세 조회 방식)",
-    "as_of": "2026-12-27 07:15",
+    "as_of": "2026-12-28 07:15",
     "ok": true,
     "stale": false,
     "note": "계좌 전체(프로그램 밖 매매 포함) · 결제 후(약 2영업일) 반영"
@@ -451,7 +451,7 @@
     "n_sells": 13,
     "source": "매매일지 + 결제일 환율(ECB)",
     "method": "선입선출법(증권사 양도세 조회 방식)",
-    "as_of": "2026-12-27 07:15",
+    "as_of": "2026-12-28 07:15",
     "ok": true,
     "stale": false,
     "note": "프로그램이 낸 주문만 포함"
@@ -462,7 +462,7 @@
     "n_sells": 103,
     "source": "메리츠 체결내역 API + 결제일 환율(ECB)",
     "method": "선입선출법(증권사 양도세 조회 방식)",
-    "as_of": "2026-12-27 07:15",
+    "as_of": "2026-12-28 07:15",
     "ok": true,
     "stale": false,
     "note": "계좌 전체(프로그램 밖 매매 포함)"
@@ -473,7 +473,7 @@
   "harvest": {
    "need_krw": 0,
    "deadline_ny": "2026-12-30",
-   "days_left": 3,
+   "days_left": 2,
    "holdings": [
     {
      "ticker": "CONL",
