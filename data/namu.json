@@ -3,13 +3,13 @@
  "label": "나무증권",
  "slug": "namu",
  "mode": "실전투자",
- "updated_at": "2026-12-29 06:10:26",
- "updated_at_iso": "2026-12-29T06:10:26.865604+09:00",
- "now_ny": "2026-12-28 16:10:25 EST",
+ "updated_at": "2026-12-29 18:00:24",
+ "updated_at_iso": "2026-12-29T18:00:24.046065+09:00",
+ "now_ny": "2026-12-29 04:00:22 EST",
  "schedule": {
-  "last_run_date": "2026-12-28",
+  "last_run_date": "2026-12-29",
   "last_reconcile_date": "2026-12-29",
-  "next_daily_run": "2026-12-29 18:00:00 KST",
+  "next_daily_run": "2026-12-30 18:00:00 KST",
   "next_reconcile_run": "2026-12-30 06:10:00 KST",
   "next_preview_run": null
  },
@@ -23,10 +23,10 @@
   "today_buy_attempt": 243.19
  },
  "reconciliation": {
-  "checked_at": "2026-12-28",
-  "real_usd_cash": 2596.9,
-  "local_total_cash": 2607.55,
-  "diff": -10.65,
+  "checked_at": "2026-12-29",
+  "real_usd_cash": 2542.84,
+  "local_total_cash": 2553.54,
+  "diff": -10.7,
   "rp_mode": null
  },
  "account_snapshot": {
@@ -156,7 +156,56 @@
    "closed_cycles_pl": 0
   }
  },
- "pending_orders": [],
+ "pending_orders": [
+  {
+   "ticker": "TQQQ",
+   "side": "sell",
+   "tag": "quarter_sell",
+   "order_type": "LOC_SELL_UP",
+   "qty": 5.0,
+   "price": 54.49575636554914
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "sell",
+   "tag": "fixed_sell",
+   "order_type": "LIMIT_SELL",
+   "qty": 16.0,
+   "price": 59.54829129302844
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "buy",
+   "tag": "buy_avg_half",
+   "order_type": "LOC_BUY",
+   "qty": 2.0,
+   "price": 51.78112286350299
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "buy",
+   "tag": "buy_star_half",
+   "order_type": "LOC_BUY",
+   "qty": 1.0,
+   "price": 54.485756
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "buy",
+   "tag": "ladder_buy",
+   "order_type": "LOC_BUY",
+   "qty": 1.0,
+   "price": 47.3
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "buy",
+   "tag": "ladder_buy",
+   "order_type": "LOC_BUY",
+   "qty": 1.0,
+   "price": 37.84
+  }
+ ],
  "bot_username": "hahamusuko_muhan_bot",
  "tax": null
 }
