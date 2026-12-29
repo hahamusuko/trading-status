@@ -3,13 +3,13 @@
  "label": "키움",
  "slug": "kiwoom",
  "mode": "실전투자",
- "updated_at": "2026-12-29 06:10:28",
- "updated_at_iso": "2026-12-29T06:10:28.355488+09:00",
- "now_ny": "2026-12-28 16:10:26 EST",
+ "updated_at": "2026-12-29 18:00:16",
+ "updated_at_iso": "2026-12-29T18:00:16.079038+09:00",
+ "now_ny": "2026-12-29 04:00:14 EST",
  "schedule": {
-  "last_run_date": "2026-12-28",
+  "last_run_date": "2026-12-29",
   "last_reconcile_date": "2026-12-29",
-  "next_daily_run": "2026-12-29 18:00:00 KST",
+  "next_daily_run": "2026-12-30 18:00:00 KST",
   "next_reconcile_run": "2026-12-30 06:10:00 KST",
   "next_preview_run": null
  },
@@ -23,10 +23,10 @@
   "today_buy_attempt": 247.03
  },
  "reconciliation": {
-  "checked_at": "2026-12-28",
-  "real_usd_cash": 2904.98,
-  "local_total_cash": 2933.85,
-  "diff": -28.87,
+  "checked_at": "2026-12-29",
+  "real_usd_cash": 2850.84,
+  "local_total_cash": 2879.84,
+  "diff": -29.0,
   "rp_mode": null
  },
  "account_snapshot": {
@@ -156,7 +156,56 @@
    "closed_cycles_pl": 0
   }
  },
- "pending_orders": [],
+ "pending_orders": [
+  {
+   "ticker": "TQQQ",
+   "side": "sell",
+   "tag": "quarter_sell",
+   "order_type": "LOC_SELL_UP",
+   "qty": 5.0,
+   "price": 54.76348629552857
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "sell",
+   "tag": "fixed_sell",
+   "order_type": "LIMIT_SELL",
+   "qty": 13.0,
+   "price": 59.030006332012576
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "buy",
+   "tag": "buy_avg_half",
+   "order_type": "LOC_BUY",
+   "qty": 2.0,
+   "price": 51.33044028870659
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "buy",
+   "tag": "buy_star_half",
+   "order_type": "LOC_BUY",
+   "qty": 1.0,
+   "price": 54.753486
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "buy",
+   "tag": "ladder_buy",
+   "order_type": "LOC_BUY",
+   "qty": 1.0,
+   "price": 49.79
+  },
+  {
+   "ticker": "TQQQ",
+   "side": "buy",
+   "tag": "ladder_buy",
+   "order_type": "LOC_BUY",
+   "qty": 1.0,
+   "price": 39.83
+  }
+ ],
  "bot_username": "hahamusuko_muhan_bot",
  "tax": null
 }
