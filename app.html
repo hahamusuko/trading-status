@@ -398,7 +398,7 @@ function harvestCard(t) {
       <td class="${sgn(r.unreal_krw)}">${won(r.unreal_krw)}</td><td>${won(r.loss_per_share_krw)}</td>
       <td>${h.need_krw ? ((r.short !== undefined ? r.short : (r.shares_to_offset >= r.qty && -r.unreal_krw < h.need_krw)) ? `${r.shares_to_offset >= r.qty ? '전부(' + esc(r.qty) + ')' : esc(r.shares_to_offset) + '주'} <span class="note">부족</span>` : `${esc(r.shares_to_offset)}주`) : '-'}</td></tr>`).join('')}</tbody></table></div>`
     : '<div class="note">평가손실이 난 보유 종목이 없습니다.</div>';
-  return `<div class="card nc" style="margin-top:12px" id="hv-calc"><h3>💡 절세 계산 <span class="badge ${urgent}">결제 마감 뉴욕 ${esc(h.deadline_ny)} · ${esc(h.days_left)}일 남음</span></h3>
+  return `<div class="card nc" style="margin-top:12px" id="hv-calc"><h3>💡 절세 계산 <span class="badge ${urgent}">${h.days_left < 0 ? `올해 마감(뉴욕 ${esc(h.deadline_ny)}) 지남` : `결제 마감 뉴욕 ${esc(h.deadline_ny)} · ${esc(h.days_left)}일 남음`}</span></h3>
     <dl class="kv"><dt>세금 0원까지 상쇄할 손실</dt><dd><b>${won(h.need_krw)}</b></dd><dt>지금 평가손실 합계</dt><dd class="down">${won(-h.loss_available_krw)}</dd></dl>
     ${rows}
     <div class="note">'상쇄 주수'는 그 종목 하나로 ${won(h.need_krw)}을 채울 때 필요한 주수입니다(선입선출 — 먼저 산 것부터 팔림). '주당'은 평균입니다. 위쪽이 프로그램 밖 보유분입니다.</div>
